@@ -8,6 +8,10 @@
 
 **49.25 MiB**　·　[Release notes](https://github.com/amazing1102/SaveArc/releases/tag/v1.0.0)　·　[SHA-256 Checksums](https://github.com/amazing1102/SaveArc/releases/download/v1.0.0/SHA256SUMS.txt)　·　[MIT](LICENSE)
 
+## SaveArc in 24 seconds · Backup and restore
+
+https://github.com/user-attachments/assets/57d0f878-a5eb-4cc1-be30-f69fc1a2f789
+
 ![Save timeline with snapshots grouped by mission](docs/images/timeline-en.png)
 
 _All screenshots use simulated saves._

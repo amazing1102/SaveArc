@@ -8,6 +8,10 @@
 
 **49.25 MiB**　·　[Описание версии](https://github.com/amazing1102/SaveArc/releases/tag/v1.0.0)　·　[SHA-256 Контрольные суммы](https://github.com/amazing1102/SaveArc/releases/download/v1.0.0/SHA256SUMS.txt)　·　[MIT](LICENSE)
 
+## SaveArc за 24 секунды · Копирование и восстановление
+
+https://github.com/user-attachments/assets/57d0f878-a5eb-4cc1-be30-f69fc1a2f789
+
 ![История сохранений с группировкой по заданиям](docs/images/timeline-ru.png)
 
 _На снимках экрана использованы тестовые сохранения._

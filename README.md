@@ -8,6 +8,10 @@
 
 **49.25 MiB**　·　[版本说明](https://github.com/amazing1102/SaveArc/releases/tag/v1.0.0)　·　[SHA-256 校验文件](https://github.com/amazing1102/SaveArc/releases/download/v1.0.0/SHA256SUMS.txt)　·　[MIT](LICENSE)
 
+## 24 秒看懂 SaveArc · 自动备份与存档回退
+
+https://github.com/user-attachments/assets/57d0f878-a5eb-4cc1-be30-f69fc1a2f789
+
 ![存档时间轴，按任务展开不同时间的备份](docs/images/timeline-zh-CN.png)
 
 _以下截图均使用模拟存档。_

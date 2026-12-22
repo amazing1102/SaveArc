@@ -8,6 +8,10 @@
 
 **49.25 MiB**　·　[版本說明](https://github.com/amazing1102/SaveArc/releases/tag/v1.0.0)　·　[SHA-256 校驗檔](https://github.com/amazing1102/SaveArc/releases/download/v1.0.0/SHA256SUMS.txt)　·　[MIT](LICENSE)
 
+## 24 秒認識 SaveArc · 自動備份與存檔還原
+
+https://github.com/user-attachments/assets/57d0f878-a5eb-4cc1-be30-f69fc1a2f789
+
 ![存檔時間軸，按任務展開不同時間的備份](docs/images/timeline-zh-TW.png)
 
 _本頁截圖均使用模擬存檔。_
