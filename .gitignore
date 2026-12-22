@@ -1,0 +1,23 @@
+# Build and local test output
+**/bin/
+**/obj/
+artifacts/
+.vs/
+*.user
+*.suo
+# Private backups, notes, images, exports and recovery data
+备份库/
+暂存区/
+TimelineRecovery-*/
+saves/
+saves-backup-*/
+*.zip
+*.exe
+*.dll
+*.pdb
+*.log
+*.jpg
+*.png
+*.json
+*.bak
+.env*

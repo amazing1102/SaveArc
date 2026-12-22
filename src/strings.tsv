@@ -1,0 +1,164 @@
+存档时间轴	存檔時間軸	Save timeline	История сохранений
+打开备份库	打開備份庫	Library	Архив
+最小化到托盘	最小化到系統匣	To tray	В трей
+正在核对本机存档…	正在核對本機存檔…	Checking saves…	Проверка сохранений…
+搜索	搜尋	Search	Поиск
+搜索任务名、时间、版本号或备注，例如  姐妹出游 17:23	搜尋任務名、時間、版本號或備註，例如  姐妹出游 17:23	Mission, time, version or note	Название, время, версия или заметка
+只看收藏	只看收藏	Favorites	Избранное
+清空	清空	Clear	Сброс
+重新扫描	重新掃描	Rescan	Обновить
+导入备份	匯入備份	Import	Импорт
+导出所选	匯出所選	Export	Экспорт
+全部展开	全部展開	Expand all	Развернуть
+全部折叠	全部折疊	Collapse all	Свернуть
+空间统计与清理预览	空間統計與清理預覽	Storage & cleanup	Место и очистка
+状态	狀態	Status	Статус
+任务名称  ▾	任務名稱  ▾	Mission  ▾	Задание  ▾
+章节	章節	Chapter	Глава
+进度估算	進度估算	Est. progress	Прогресс ≈
+保存时间 ↓	儲存時間 ↓	Saved ↓	Сохранено ↓
+版本	版本	Version	Версия
+标记	標記	Flags	Метки
+备注	備註	Note	Заметка
+保存备注	儲存備註	Save note	Сохранить
+撤销上次回退	撤銷上次還原	Undo restore	Отменить откат
+回退到所选存档	還原到所選存檔	Restore selected	Восстановить
+打开存档目录	打開存檔目錄	Save folder	Папка сохранений
+退出管理器	退出管理器	Exit	Выход
+打开存档时间轴	打開存檔時間軸	Show timeline	Открыть историю
+停止监控并退出	停止監控并退出	Stop monitoring and exit	Остановить и выйти
+仍在自动备份	仍在自動備份	Backups still running	Копирование продолжается
+双击托盘图标打开，右键可退出。	按兩下系統匣圖標打開，右鍵可退出。	Double-click the tray icon to open. Right-click to exit.	Двойной щелчок в трее открывает окно. Правый щелчок для выхода.
+操作未完成	操作未完成	Action failed	Ошибка
+存在无法读取的备份，已跳过。请检查备份库	存在無法讀取的備份，已跳過。請檢查備份庫	Unreadable backups skipped. Check the library.	Пропущены нечитаемые копии. Проверьте архив.
+●  正在监控   ·   关闭窗口后继续在托盘备份	●  正在監控   ·   關閉視窗后繼續在系統匣備份	●  Monitoring   ·   Closing the window keeps backups running	●  Отслеживание   ·   После закрытия окна копирование продолжится
+正在监控存档	正在監控存檔	Monitoring	Отслеживание
+请检查备份状态	請檢查備份狀態	Check backup status	Проверьте копии
+● 当前	● 當前	● Current	● Сейчас
+☆ 收藏	☆ 收藏	☆ Favorite	☆ В избранное
+收藏	收藏	Favorite	Избранное
+取消收藏	取消收藏	Unfavorite	Убрать звезду
+锁定	鎖定	Lock	Защитить
+已锁定	已鎖定	Locked	Защита
+解锁	解鎖	Unlock	Снять защиту
+解锁备份	解鎖備份	Unlock backup	Снять защиту
+解锁后可修改备注、章节、截图和收藏，也可将此备份作为回退目标。确认解锁？	解鎖后可修改備註、章節、螢幕截圖和收藏，也可將此備份作為還原目標。確認解鎖？	Unlock this backup to edit it or restore from it?	Снять защиту для изменения или восстановления этой копии?
+校正章节	校正章節	Set chapter	Глава
+添加截图	添加螢幕截圖	Add image	Снимок
+更换截图	更換螢幕截圖	Replace image	Заменить
+放大预览	放大預覽	Enlarge	Увеличить
+暂无截图\n可从本机添加	暫無螢幕截圖\n可從本機添加	No screenshot\nClick to add	Нет снимка\nНажмите, чтобы добавить
+截图无法读取	螢幕截圖無法讀取	Image unavailable	Ошибка снимка
+已锁定，解锁后可编辑或回退	已鎖定，解鎖后可編輯或還原	Unlock to edit or restore	Для правок и отката снимите защиту
+* 按任务名称匹配章节	* 按任務名稱匹配章節	* Chapter matched by title	* Глава по названию
+请选择存档	請選擇存檔	Select a save	Выберите сохранение
+输入章节编号，0 表示自动识别。\n以后遇到同名任务会自动匹配，有冲突时保留待确认。	輸入章節編號，0 表示自動識別。\n以后遇到同名任務會自動匹配，有沖突時保留待確認。	Enter a chapter or 0 for automatic matching.\nSame titles share a chapter unless labels conflict.	Введите главу или 0 для автоопределения.\nПри совпадении названий глава определяется автоматически, кроме конфликтов.
+保存	儲存	Save	Сохранить
+选择游戏截图	選擇游戲螢幕截圖	Choose screenshot	Выберите снимок
+截图	螢幕截圖	Images	Снимки
+此节点没有截图。可点击“添加截图”选择 PNG 或 JPEG。	此節點沒有螢幕截圖。可點選“添加螢幕截圖”選擇 PNG 或 JPEG。	No screenshot. Add a PNG or JPEG first.	Нет снимка. Добавьте PNG или JPEG.
+给这个节点添加备注，例如「分支选择前」	給這個節點添加備註，例如「分支選擇前」	Add a note, e.g. before the choice	Добавьте заметку, например «До выбора»
+点击任务名折叠；搜索时始终展开	點選任務名折疊；搜尋時始終展開	Click a title to collapse. Search expands results.	Нажмите на название, чтобы свернуть. Поиск разворачивает группы.
+点击任务名称展开，当前行仅代表显示时间的节点	點選任務名稱展開，當前行僅代表顯示時間的節點	Click to expand. Actions apply to the displayed save only.	Нажмите для раскрытия. Действия относятся к показанной записи.
+选择本管理器导出的 ZIP 备份	選擇本管理器匯出的 ZIP 備份	Choose an exported SaveArc ZIP	Выберите ZIP из SaveArc
+存档备份	存檔備份	Save archive	Архив
+已导入备份库，重复项自动合并。当前游戏存档未改变。	已匯入備份庫，重復項自動合并。當前游戲存檔未改變。	Imported. Duplicates skipped. Your live save is unchanged.	Импорт завершён. Дубликаты пропущены. Текущее сохранение не изменено.
+确认回退	確認還原	Confirm restore	Подтвердите откат
+回退完成	還原完成	Restore complete	Восстановлено
+已回退至	已還原至	Restored	Восстановлено
+。现在可以打开游戏。	。現在可以打開游戲。	. You can start the game now.	. Можно запустить игру.
+已回退。无法记录撤销按钮，请从时间轴选择	已還原。無法記錄撤銷按鈕，請從時間軸選擇	Restored. Undo unavailable. Select this time to go back	Восстановлено. Для отмены выберите время
+恢复。	恢復。	.	.
+管理器已在运行，请双击任务栏通知区的绿色图标。	管理器已在運行，請按兩下任務欄通知區的綠色圖標。	Already running. Double-click the tray icon.	Программа уже запущена. Дважды щёлкните значок в трее.
+自动备份	自動備份	Auto	Авто
+历史备份	歷史備份	History	История
+回退前	還原前	Prior	До отката
+导入	匯入	Imported	Импорт
+未知	未知	Unknown	Нет данных
+序幕	序幕	Prologue	Пролог
+待确认	待確認	Unknown	Неизвестно
+第{0}章	第{0}章	Ch. {0}	Гл. {0}
+剧情进度（估算）	劇情進度（估算）	Est. progress	Прогресс ≈
+{0} 份备份   ·   {1}   ·   匹配 {2} 份   /   点击任务名展开或折叠	{0} 份備份   ·   {1}   ·   匹配 {2} 份   /   點選任務名展開或折疊	{0} saves   ·   {1}   ·   {2} matches   /   Click a mission to expand	{0} копий   ·   {1}   ·   Найдено {2}   /   Нажмите на задание
+当前	當前	Current	Сейчас
+目标	目標	Target	Цель
+仅替换 {0} 剧情槽位。回退前会保留当前进度，玩家资料和设置不变。\n请保持游戏和启动器关闭，直到操作完成。\n\n确认回退吗？	僅替換 {0} 劇情槽位。還原前會保留當前進度，玩家資料和設定不變。\n請保持游戲和啟動器關閉，直到操作完成。\n\n確認還原嗎？	Replace only slot {0}? Current progress will be backed up. Profile and settings stay unchanged.\nKeep the game and launcher closed until completion.\n\nRestore now?	Заменить только слот {0}? Текущий прогресс будет сохранён. Профиль и настройки не изменятся.\nНе запускайте игру и лаунчер до окончания.\n\nВосстановить?
+备份空间与智能保留	備份空間與智能保留	Storage and retention	Хранилище и правила
+自动整理新增备份	自動整理新增備份	Auto-stage new saves	Автоотбор новых копий
+每 5 分钟留一份	每 5 分鐘留一份	Keep every 5 min	Каждые 5 минут
+每 10 分钟留一份	每 10 分鐘留一份	Keep every 10 min	Каждые 10 минут
+任务首尾、最近 1 小时、收藏和锁定始终保留	任務首尾、最近 1 小時、收藏和鎖定始終保留	Keep first, last, recent, starred and locked	Защита: начало и конец, последний час, ★ и замок
+按任务统计	按任務統計	By mission	По заданиям
+任务	任務	Mission	Задание
+份数	份數	Count	Число
+总大小	總大小	Total	Всего
+模拟移出	模擬移出	Potential	Расчёт
+实际移出	實際移出	To stage	К переносу
+移出大小	移出大小	Move size	Объём
+逐份预览	逐份預覽	Review saves	По записям
+保存时间	儲存時間	Saved	Сохранено
+大小	大小	Size	Размер
+保留规则	保留規則	Rule	Правило
+本次处理	本次處理	Action	Действие
+暂存区	暫存區	Staging	Резерв
+模拟移出包含升级前备份，仅供估算。实际移出仅针对新增自动备份。暂存仍占磁盘空间。	模擬移出包含升級前備份，僅供估算。實際移出僅針對新增自動備份。暫存仍占磁碟空間。	Estimates include older backups. Only new automatic saves move. Staged files still use disk space.	Расчёт включает старые копии. Переносятся только новые автокопии. Резерв занимает место на диске.
+仅查看模拟移出项	僅查看模擬移出項	Candidates only	Только кандидаты
+保护保留	保護保留	Protected	Защищено
+移入暂存区	移入暫存區	Stage	Перенести
+保留	保留	Keep	Оставить
+取回选中项	取回選中項	Retrieve	Вернуть
+整理新增备份	整理新增備份	Stage new saves	Перенести новые
+确认整理	確認整理	Confirm staging	Подтверждение
+保存策略	儲存策略	Save rules	Применить
+关闭	關閉	Close	Закрыть
+暂存区可取回，取回后持续保护	暫存區可取回，取回后持續保護	Retrieved saves stay protected	Возвращённые копии защищены
+时间轴	時間軸	Timeline	История
+存档及信息	存檔及資訊	Save data	Данные
+暂存	暫存	Staged	Резерв
+受保护的旧档与取回记录共 {0} 份。模拟可移出 {1} 份，合计 {2}。\n当前档、撤销节点、手动标注和导入记录也会保留。	受保護的舊檔與取回記錄共 {0} 份。模擬可移出 {1} 份，合計 {2}。\n當前檔、撤銷節點、手動標注和匯入記錄也會保留。	Protected old or retrieved saves: {0}. Potential: {1} saves ({2}).\nCurrent, undo, annotated and imported saves stay protected.	Старых и возвращённых копий под защитой: {0}. Расчёт: {1} копий ({2}).\nТекущие, отмеченные и импортированные копии и точка отмены сохраняются.
+实际移入暂存区  {0} 份  /  {1}       整理后时间轴  {2}	實際移入暫存區  {0} 份  /  {1}       整理后時間軸  {2}	To stage: {0}  /  {1}       Timeline after: {2}	К переносу: {0}  /  {1}       Останется: {2}
+将预览中的 {0} 份新增备份移入暂存区？可从暂存区取回，保留旧档。	將預覽中的 {0} 份新增備份移入暫存區？可從暫存區取回，保留舊檔。	Stage {0} new saves? You can retrieve them later. Older backups stay protected.	Перенести новые копии ({0}) в резерв? Их можно вернуть. Старые останутся.
+间隔内	間隔內	In interval	В интервале
+任务末份	任務末份	Last save	Конец
+任务首份	任務首份	First save	Начало
+当前存档	當前存檔	Current	Текущее
+撤销节点	撤銷節點	Undo point	Отмена
+手动标注	手動標注	Annotated	С пометкой
+非自动备份	非自動備份	Manual	Вручную
+含其他文件	含其他檔案	Extra files	Другие файлы
+最近 1 小时	最近 1 小時	Last hour	Последний час
+已收藏	已收藏	Favorite	Избранное
+每 {0} 分钟	每 {0} 分鐘	Every {0} min	Каждые {0} мин
+保留配置异常，已暂停整理	保留配置異常，已暫停整理	Invalid retention settings. Staging paused.	Неверные правила. Отбор приостановлен.
+无法核对当前存档，已跳过整理	無法核對當前存檔，已跳過整理	Cannot verify current save. Staging skipped.	Проверка не удалась. Отбор пропущен.
+时间轴已有相同记录	時間軸已有相同記錄	Save already in timeline	Копия уже в истории
+数据路径无效	資料路徑無效	Invalid data folder	Неверная папка данных
+路径已变化，请重新启动管理器	路徑已變化，請重新啟動管理器	Path changed. Restart SaveArc.	Путь изменился. Перезапустите SaveArc.
+未发现完整剧情槽位，请检查存档目录	未發現完整劇情槽位，請檢查存檔目錄	No complete story slot. Check your save folder.	Нет полного слота. Проверьте папку.
+存档不完整或格式不匹配	存檔不完整或格式不匹配	Incomplete or unsupported save	Неполное сохранение или неверный формат
+请先解锁	請先解鎖	Unlock first	Сначала снимите защиту
+该备份已锁定，请先解锁。	該備份已鎖定，請先解鎖。	Unlock this backup first.	Сначала снимите защиту копии.
+图片请控制在 24 MB 以内	圖片請控制在 24 MB 以內	Maximum image size is 24 MB	Снимок не более 24 МБ
+请选择 PNG 或 JPEG 图片	請選擇 PNG 或 JPEG 圖片	Choose PNG or JPEG	Выберите PNG или JPEG
+标记不可读	標記不可讀	Unreadable marks	Не удалось прочитать метки
+写入中	寫入中	Writing	Запись
+将自动重试 ·	將自動重試 ·	Retrying ·	Повтор ·
+备份未完成 ·	備份未完成 ·	Backup incomplete ·	Копирование не завершено ·
+备份库必须独立于游戏目录	備份庫必須獨立于游戲目錄	Use a library outside the game folder	Архив должен быть вне папки игры
+拒绝操作链接或重定向目录	拒絕操作鏈接或重定向目錄	Linked folders are unsupported	Ссылки на папки не поддерживаются
+主体和描述文件不一致，等待写入完成	主體和描述檔案不一致，等待寫入完成	Waiting for matching save and header	Ожидание записи данных и заголовка
+备份完整性校验失败	備份完整性校驗失敗	Backup integrity check failed	Нарушена целостность копии
+备份信息已变化，请刷新	備份資訊已變化，請重新整理	Backup changed. Refresh.	Копия изменилась. Обновите список.
+目标槽位有多个版本或未知文件，已停止回退	目標槽位有多個版本或未知檔案，已停止還原	Multiple versions or unknown files. Restore stopped.	Несколько версий или неизвестные файлы. Откат остановлен.
+槽位文件数量异常，已停止回退	槽位檔案數量異常，已停止還原	Unexpected file count. Restore stopped.	Неожиданное число файлов. Откат остановлен.
+请先完全退出游戏和启动器，再进行回退。检测到	請先完全退出游戲和啟動器，再進行還原。檢測到	Close the game and launcher first. Running	Закройте игру и лаунчер. Запущено
+当前存档已变化，回退取消	當前存檔已變化，還原取消	Save changed. Restore cancelled.	Сохранение изменилось. Откат отменён.
+当前存档已变化或与目标相同，请刷新	當前存檔已變化或與目標相同，請重新整理	Save changed or identical. Refresh.	Копия изменилась или совпадает. Обновите список.
+存档已变化或与目标相同，请重新扫描	存檔已變化或與目標相同，請重新掃描	Save changed or identical. Rescan.	Копия изменилась или совпадает. Обновите список.
+回退中断，请勿启动游戏。原档保留在	還原中斷，請勿啟動游戲。原檔保留在	Restore interrupted. Do not start the game. Original in	Сбой отката. Не запускайте игру. Оригинал в
+回退未完成，已放回原档。	還原未完成，已放回原檔。	Restore failed. Original reinstated.	Ошибка. Исходные файлы возвращены.
+请先通过启动器创建一个存档	請先通過啟動器創建一個存檔	Create a save in the game first.	Сначала создайте сохранение в игре.
+未找到唯一玩家目录，请检查存档路径	未找到唯一玩家目錄，請檢查存檔路徑	Expected one player profile. Check the folder.	Нужен один профиль. Проверьте папку.
+有未保存的备注，请先保存或清空。	有未儲存的備註，請先儲存或清空。	Save or clear the note first.	Сохраните или очистите заметку.
+确定	確定	OK	ОК
+取消	取消	Cancel	Отмена
